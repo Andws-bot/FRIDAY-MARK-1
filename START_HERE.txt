@@ -1,0 +1,8 @@
+1. Install Python 3.11.
+2. Open PowerShell in this folder.
+3. Run: py -3.11 -m venv .venv
+4. Run: .\.venv\Scripts\Activate.ps1
+5. Run: python -m pip install -r requirements.txt
+6. Run: $env:GROQ_API_KEY = "YOUR_GROQ_API_KEY"
+7. Run: python friday.py
+See README.md for GitHub upload instructions and troubleshooting.

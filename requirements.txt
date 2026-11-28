@@ -1,0 +1,21 @@
+# Recommended: Python 3.11 on Windows 10/11
+# Install with: python -m pip install -r requirements.txt
+
+customtkinter>=5.2.2
+Pillow>=10.0.0
+pyttsx3>=2.90
+openai>=1.40.0
+yt-dlp>=2024.8.6
+psutil>=5.9.8
+ddgs>=9.0.0
+pypdf>=4.3.1
+python-docx>=1.1.2
+SpeechRecognition>=3.10.4
+sounddevice>=0.4.7
+numpy<2
+mediapipe==0.10.21
+pyautogui>=0.9.54
+opencv-python>=4.10.0.84
+huggingface-hub>=0.24.0
+qrcode[pil]>=7.4.2
+pywin32>=306; platform_system == "Windows"
